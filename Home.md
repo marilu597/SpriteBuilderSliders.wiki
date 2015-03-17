@@ -46,3 +46,7 @@ Classes (ccb files in SpriteBuilder)
 
 MVP Milestones
 ==============
+
+* Have the full experience of the game: start game screen, game screen, score screen.
+* Polish look and feel of the game: add images and animations, add backgrounds to every new level.
+
