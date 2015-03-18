@@ -1,11 +1,17 @@
+Total Weeks = 6
+Current week = 1
+
 MVP Milestones
 ==============
 
 Week 1
 ------
-* Have the full experience of the game: start game screen, game screen, score screen.
-  * Save game progress if the user exits the game and load that progress when the user re-enters the game
-* Have the final mechanics for the soldiers movement implemented.
+* Have the full experience of the gam which includes following 
+* start game screen, game screen with core game play 
+* Have the final mechanics for the soldiers movement implemented - based on speed of the soldiers, stop them
+* Save game progress if the user exits the game and load that progress when the user re-enters the game
+* Pause and Restart buttons
+* score & history screen 
 
 Week 2
 ------
