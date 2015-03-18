@@ -47,6 +47,27 @@ Classes (ccb files in SpriteBuilder)
 MVP Milestones
 ==============
 
+Week 1
+------
 * Have the full experience of the game: start game screen, game screen, score screen.
-* Polish look and feel of the game: add images and animations, add backgrounds to every new level.
+  * Save game progress if the user exits the game and load that progress when the user re-enters the game
+* Have the final mechanics for the soldiers movement implemented.
 
+Week 2
+------
+* Define 10 levels for the game: enemies, power ups
+
+Week 3
+------
+* Polish look and feel of the game
+
+Week 4
+------
+* Add missions to the game to be completed in each run of the game
+
+Week 5
+------
+* Add game analytics
+
+Week 6
+------
