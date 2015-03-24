@@ -19,14 +19,16 @@ Incomplete:
 Week 2
 ------
 * On boarding experience
+  * Display messages the first time the user is playing
 * Pause, Restart buttons
 * About us - Copyright page
-* Collision Animation
 
 Week 3
 ------
 * Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
 Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
+* Collision Animation
+  * When the ball collides with the character, something will happen
 
 Week 4
 ------
