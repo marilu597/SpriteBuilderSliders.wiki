@@ -12,6 +12,15 @@ Week 1
  * Ligthning: to remove all the balls from screen
  * Blast: colorful to remove all the balls of same color as character
  * 1 up - get extra life
+ * Add Lottery type ball - once in 100 points - which adds 100 points 
+
+Complete:
+* Design and Implement Special Balls
+ * 2x - points start increasing by 2 (doubles last point scale) - it should also double the rate at which     special balls appear (this should appear only after 60 points)
+ * After 100 points and after 200 and 500 increase the speed of balls moving down
+ * Ligthning: to remove all the balls from screen
+ * Blast: colorful to remove all the balls of same color as character
+ * 1 up - get extra life
 
 Incomplete:
  * Add Lottery type ball - once in 100 points - which adds 100 points 
@@ -23,15 +32,28 @@ Week 2
 * Pause, Restart buttons
 * About us - Copyright page
 
+Complete
+* Pause, Restart buttons
+
+In Progress
+* On boarding experience
+  * Display messages the first time the user is playing
+
+Incomplete
+* About us - Copyright page
+
 Week 3
 ------
-* Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
-Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
 * Collision Animation
   * When the ball collides with the character, something will happen
+* Complete the five leves:
+  * Add messages
+  * Enable/disable the levels
 
 Week 4
 ------
+* Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
+Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
 * Level 3 - Create missions when user hits certain score - hit all red balls, avoid blue balls, hit only marbles, avoid all marbles… Let user roll a dice and based on result user gets assigned mission
 
 Week 5
