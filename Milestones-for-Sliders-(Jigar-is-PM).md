@@ -12,6 +12,13 @@ Week 1
 * Pause and Restart buttons
 * score & history screen 
 
+Complete
+* Have the full experience of the game which includes following 
+* start game screen, game screen with core game play 
+* Have the final mechanics for the soldiers movement implemented - based on speed of the soldiers, stop them
+* Pause and Restart buttons
+* score & history screen
+
 Incomplete
 * Save game progress if the user exits the game and load that progress when the user re-enters the game
 
@@ -22,9 +29,20 @@ Week 2
   * obstacles: rocks
   * Let user know which level he is in
 
+Complete
+* Save game progress if the user exits the game and load that progress when the user re-enters the game
+* Enemy can kill soldiers
+* 3 Levels for game
+* Let user know which level he is in
+
+Removed from plan
+* 2 more levels with obstacles
+
 Week 3
 ------
 * Add power ups in levels
+  * unbreakable: soldier cannot be killed
+  * more attack: to kill enemies in less hits.
 * Polish look and feel of the game
 
 Week 4
