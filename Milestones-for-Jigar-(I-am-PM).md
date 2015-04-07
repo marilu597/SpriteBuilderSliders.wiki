@@ -50,6 +50,13 @@ Week 3
   * Add messages
   * Enable/disable the levels
 
+Incomplete:
+* Collision Animation
+  * When the ball collides with the character, something will happen
+
+Complete:
+
+
 Week 4
 ------
 * Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
