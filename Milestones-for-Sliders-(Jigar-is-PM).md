@@ -45,6 +45,16 @@ Week 3
   * more attack: to kill enemies in less hits.
 * Polish look and feel of the game
 
+Complete
+* Changed Game Mechanics - Enemy shoot at hero randomly if hero does not kill enemy
+In progress
+* Polish look and feel of the game
+
+InComplete
+* Add power ups in levels
+  * unbreakable: soldier cannot be killed
+  * more attack: to kill enemies in less hits.
+
 Week 4
 ------
 * Design on boarding experience
