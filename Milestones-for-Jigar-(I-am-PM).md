@@ -62,9 +62,17 @@ Complete:
 
 Week 4
 ------
-* Level 2 - Balls and Marbles (or mushrooms or asteroids or any fancy object)
-Add marbles along with balls - but their meaning is reversed - collide with same color marbles and avoid different colored marbles
-* Level 3 - Create missions when user hits certain score - hit all red balls, avoid blue balls, hit only marbles, avoid all marbles… Let user roll a dice and based on result user gets assigned mission
+* Level 2 - Balls and Mushrooms
+  * Add mushrooms along with balls - but their meaning is reversed - collide with same color mushrooms and avoid different colored balls
+
+Complete
+* Collision Animation
+  * When the ball collides with the character, something will happen
+
+Incomplete
+* Level 2 - Balls and Mushrooms
+  * Add mushrooms along with balls - but their meaning is reversed - collide with same color mushrooms and avoid different colored balls
+
 
 Week 5
 ------
