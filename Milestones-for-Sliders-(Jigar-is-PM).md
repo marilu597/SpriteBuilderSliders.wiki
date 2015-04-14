@@ -59,9 +59,12 @@ Week 4
 ------
 * Design on boarding experience
 
+Incomplete
+* Design on boarding experience
+
 Week 5
 ------
-* Add missions to the game to be completed in each run of the game
+* Add game analytics
 
 Week 6
 ------
