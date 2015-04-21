@@ -78,6 +78,10 @@ Week 5
 ------
 * Polish and Testing 
 
+Complete
+* Level 2 - Balls and Mushrooms
+  * Add mushrooms along with balls - but their meaning is reversed - collide with same color mushrooms and avoid different colored balls
+
 Incomplete
 * Polish and Testing 
 
