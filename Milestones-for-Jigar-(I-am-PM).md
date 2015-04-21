@@ -102,3 +102,4 @@ Week 6
 * Make list of every game object interaction
   * Ball explosion when it collides with character
   * Interaction between the character and a power up
+  * when the timer is up, animate character to let the user know a live has been lost
