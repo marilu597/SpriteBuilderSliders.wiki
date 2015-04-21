@@ -64,8 +64,10 @@ Incomplete
 
 Week 5
 ------
-* Analytics
+* Game Analytics
 
+Incomplete
+* Game Analytics
 
 Week 6
 ------
