@@ -64,20 +64,8 @@ Incomplete
 
 Week 5
 ------
-* Fix bug: the character sometimes disappears
+* Analytics
 
-* Make a list of everything that could move
-  * The balls
-  * The character
-  * Score
-  * Lives
-  * Timer
-* Make a list of every user interaction
-  * Buttons
-  * Touch to move the character
-* Make list of every game object interaction
-  * Ball explosion when it collides with character
-  * Interaction between the character and a power up
 
 Week 6
 ------
